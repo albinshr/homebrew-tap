@@ -1,28 +1,28 @@
 class Cell < Formula
   desc "Cellular automata in your terminal"
   homepage "https://github.com/albinshr/cell"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/albinshr/cell/releases/download/v0.2.1/cell_Darwin_arm64.tar.gz"
-      sha256 "95e7be176fd48df7fe0e4d6f1a16e8fa51c65edcad6579c5b895fc13211f7929"
+      url "https://github.com/albinshr/cell/releases/download/v0.3.0/cell_Darwin_arm64.tar.gz"
+      sha256 "8b41d38493ade559f65baf17b02f6d6194292460b75de89228ff037909253b77"
     end
     on_intel do
-      url "https://github.com/albinshr/cell/releases/download/v0.2.1/cell_Darwin_x86_64.tar.gz"
-      sha256 "5d70bd0bf2aa9344a51ee00964bdcb15df77d6acfbed2963f45ea45e71a14599"
+      url "https://github.com/albinshr/cell/releases/download/v0.3.0/cell_Darwin_x86_64.tar.gz"
+      sha256 "b3ff1d44a0aafdf102f2b77dd3fbb0e2494b067f7d5f7dfb9c3350e969d0ec9f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/albinshr/cell/releases/download/v0.2.1/cell_Linux_arm64.tar.gz"
-      sha256 "a8694ce48bd37e83b81f4b645a707622338d6f72c1a7e0a124c6dedc3b9169de"
+      url "https://github.com/albinshr/cell/releases/download/v0.3.0/cell_Linux_arm64.tar.gz"
+      sha256 "fd8320ff6cdfa3263a7935bf7d1096d8d1c9875e764d5ed490cb73fe0d2ce87a"
     end
     on_intel do
-      url "https://github.com/albinshr/cell/releases/download/v0.2.1/cell_Linux_x86_64.tar.gz"
-      sha256 "4eb55d7ec1e7c7f19debb817ff759dd628b00ff4d542d9510f0a20b53dd70b4b"
+      url "https://github.com/albinshr/cell/releases/download/v0.3.0/cell_Linux_x86_64.tar.gz"
+      sha256 "5c381bd0c58fd5149028c7a2c6b3da5243389c6a075e15608f631a9abc366f9a"
     end
   end
 
